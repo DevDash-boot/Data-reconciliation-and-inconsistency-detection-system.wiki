@@ -4,7 +4,7 @@
 
 ## 현재 상태 (2026-12-14)
 - M1~M6 과 웹 화면을 마쳤고 열린 이슈가 없습니다.
-- 테스트 251개 통과, 라인 커버리지 87%.
+- 테스트 258개 통과, 라인 커버리지 87%.
 - 실행 방법: [README](https://github.com/DevDash-boot/Data-reconciliation-and-inconsistency-detection-system/blob/main/README.md)
 - 전체 이력과 확인하지 못한 것: [프로젝트 전체 기록](https://github.com/DevDash-boot/Data-reconciliation-and-inconsistency-detection-system/blob/main/docs/PROJECT-RECORD.md)
 
